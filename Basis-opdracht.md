@@ -1,3 +1,3 @@
-![pinout][[(https://drive.google.com/file/d/1WVv157gZ6bObnYyG4TXOAtfJWeiLol52/view?usp=sharing)]]
+![pinout][[https://drive.google.com/file/d/1WVv157gZ6bObnYyG4TXOAtfJWeiLol52/view?usp=sharing]]
 
 Voor de basis opdracht moest je een kruising maken met op iedere weg 1 groen en 1 rood licht. alle lampjes hebben we een waarde gegeven voor de arduino zodat we ze aan en uit kunnen zetten. Daarna hebben we een cyclus gecreëerd waarbij 1 groen lampje aan gaat en het rode lampje die daar bij hoort uitgaat voor 5 seconden. Dan gaan 2 seconden alle lampjes uit. En vervolgens gaat het volgende groene lampje aan.
