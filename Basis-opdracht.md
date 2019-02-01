@@ -1,1 +1,1 @@
-hoi
+Voor de basis opdracht moest je een kruising maken met op iedere weg 1 groen en 1 rood licht. alle lampjes hebben we een waarde gegeven voor de arduino zodat we ze aan en uit kunnen zetten. 
