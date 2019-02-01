@@ -1,2 +1,2 @@
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiI5vXatprgAhWGGewKHVLzBscQjRx6BAgBEAU&url=https%3A%2F%2Fwww.volkskrant.nl%2Fwetenschap%2Fdit-is-het-nieuwe-logo-van-google~b529140d6%2F&psig=AOvVaw3MOaRTE0bi-Qi1aka6RGRN&ust=1549106810064217)
+
 Voor de basis opdracht moest je een kruising maken met op iedere weg 1 groen en 1 rood licht. alle lampjes hebben we een waarde gegeven voor de arduino zodat we ze aan en uit kunnen zetten. Daarna hebben we een cyclus gecreëerd waarbij 1 groen lampje aan gaat en het rode lampje die daar bij hoort uitgaat voor 5 seconden. Dan gaan 2 seconden alle lampjes uit. En vervolgens gaat het volgende groene lampje aan.
