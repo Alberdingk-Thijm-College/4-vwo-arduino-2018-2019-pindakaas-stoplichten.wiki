@@ -1,1 +1,1 @@
-Voor de buslijn, moest er een knop zijn die de bus voor zou stellen. Als je op de knop drukt, moet 
+Voor de buslijn, moest er een knop zijn die de bus voor zou stellen. Als je op de knop drukt, komt de bus eraan. De bus die moet er zo snel mogelijk langs. Als de knop is ingedrukt laat het systeem het licht dat op dat moment nog groen de cyclus afmaken maar daarna gaat het licht voor de bus aan die op één baan zit. Dit licht was bij ons de derde van links. 
