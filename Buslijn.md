@@ -1,0 +1,1 @@
+Voor de buslijn, moest er een knop zijn die de bus voor zou stellen. Als je op de knop drukt, moet 
