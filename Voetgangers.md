@@ -1,1 +1,1 @@
-voor het voetgangers stoplicht moest er een knop komen voor de 
+voor het voetgangers stoplicht moest er een knop komen voor de voetgangers, en natuurlijk ook een stoplicht. Hiervoor hadden wij een led lampje gebruikt, als hij aan is mogen de voetgangers lopen, als hij uit is niet. Het voetgangers licht gaat pas aan als de auto stoplichten een hele cyclus gedaan hebben. De voetgangers van alle kanten steken te gelijkertijd over.
